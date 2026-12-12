@@ -26,7 +26,7 @@ val javaVersion = libs.versions.java.get().toInt()
 
 repositories {
     maven {
-        url = uri("https://repo.lclpnet.work/repository/internal")
+        url = uri("https://repo.lclpnet.work/releases")
     }
 }
 

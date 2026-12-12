@@ -1,13 +1,13 @@
 [versions]
-minecraft = "26.3"
-fabric-api = "0.160.5+26.3"
-fabric-loader = "0.19.5"
-fabric-loom = "1.17-SNAPSHOT"
+minecraft = "26.4"
+fabric-api = "0.169.0+26.4"
+fabric-loader = "0.20.1"
+fabric-loom = "1.19-SNAPSHOT"
 gradle-build-tools = "1.7.0"
 java = "25"
-kotlin = "2.4.20"
-fabric-language-kotlin = "1.14.1+kotlin.2.4.20"
-kibu = "0.161.0+26.3"
+kotlin = "2.5.0"
+fabric-language-kotlin = "1.14.4+kotlin.2.5.0"
+kibu = "0.161.1+26.4"
 
 [plugins]
 fabric-loom = { id = "net.fabricmc.fabric-loom", version.ref = "fabric-loom" }
